@@ -1,0 +1,40 @@
+[
+  {
+    "id": "poly-fed-1",
+    "slug": "fed-cut-june-2026",
+    "question": "Will the Fed cut rates by June 30, 2026?",
+    "description": "This market resolves YES if the Federal Reserve officially announces at least one rate cut by June 30, 2026. Source: Federal Reserve statement archive. Void if the FOMC is indefinitely suspended.",
+    "rules": "Resolution will be based on the first official Federal Reserve statement published by 11:59 PM ET on June 30, 2026.",
+    "category": "macro",
+    "endDate": "2026-06-30T23:59:00Z",
+    "bestBid": 0.47,
+    "bestAsk": 0.49,
+    "lastTradePrice": 0.48,
+    "liquidity": 8000,
+    "volume24hr": 2400,
+    "url": "https://polymarket.com/event/fed-cut-june-2026",
+    "orderbook": {
+      "bids": [[0.47, 1200], [0.46, 800]],
+      "asks": [[0.49, 1500], [0.5, 700]]
+    }
+  },
+  {
+    "id": "poly-cpi-1",
+    "slug": "cpi-over-3-july-2026",
+    "question": "Will US CPI be above 3.0% for July 2026?",
+    "description": "Resolves YES if the first BLS CPI print for July 2026 exceeds 3.0%. Source: U.S. Bureau of Labor Statistics CPI release.",
+    "rules": "Uses the initial official CPI release only. Revised data ignored. Market resolves after the BLS publication in August 2026.",
+    "category": "macro",
+    "endDate": "2026-08-12T12:30:00Z",
+    "bestBid": 0.31,
+    "bestAsk": 0.33,
+    "lastTradePrice": 0.32,
+    "liquidity": 6000,
+    "volume24hr": 900,
+    "url": "https://polymarket.com/event/cpi-over-3-july-2026",
+    "orderbook": {
+      "bids": [[0.31, 1000], [0.30, 800]],
+      "asks": [[0.33, 1000], [0.34, 900]]
+    }
+  }
+]
