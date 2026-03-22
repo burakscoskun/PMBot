@@ -1,0 +1,40 @@
+[
+  {
+    "ticker": "FEDCUT-JUN26",
+    "title": "Fed cuts rates by June 2026?",
+    "subtitle": "YES if the Federal Reserve announces a rate cut on or before June 30, 2026.",
+    "settlement_rules": "This market resolves to YES if an official Federal Reserve statement confirms at least one rate cut by June 30, 2026 11:59 PM ET. Source: Federal Reserve statement archive.",
+    "category": "macro",
+    "close_time": "2026-06-30T23:59:00Z",
+    "yes_bid": 55,
+    "yes_ask": 57,
+    "last_price": 56,
+    "liquidity": 15000,
+    "volume_24h": 4100,
+    "url": "https://kalshi.com/markets/FEDCUT-JUN26",
+    "orderbook": {
+      "bids": [[55, 1800], [54, 600]],
+      "asks": [[57, 1400], [58, 700]]
+    },
+    "status": "open"
+  },
+  {
+    "ticker": "USCPI-JUL26-300",
+    "title": "July 2026 CPI above 3.0%?",
+    "subtitle": "YES if annual CPI for July 2026 is greater than 3.0%.",
+    "settlement_rules": "This market resolves based on the final revised Bureau of Labor Statistics CPI reading for July 2026. Source: Bureau of Labor Statistics.",
+    "category": "macro",
+    "close_time": "2026-08-12T12:30:00Z",
+    "yes_bid": 34,
+    "yes_ask": 36,
+    "last_price": 35,
+    "liquidity": 12000,
+    "volume_24h": 1700,
+    "url": "https://kalshi.com/markets/USCPI-JUL26-300",
+    "orderbook": {
+      "bids": [[34, 1200], [33, 500]],
+      "asks": [[36, 1000], [37, 700]]
+    },
+    "status": "open"
+  }
+]
